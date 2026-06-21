@@ -1,0 +1,7 @@
+people:
+  - name: alice
+    birthtime: 642729600
+  - name: bob
+    birthtime: 501465600
+  - name: charlie
+    birthtime: 946684800
