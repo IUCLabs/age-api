@@ -55,5 +55,5 @@ people:
 ```sh
 make build    # build binary to bin/age-api
 make test     # run tests
-make docker   # build docker image
+make docker   # ko-build the release image into the local Docker daemon
 ```

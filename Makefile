@@ -26,7 +26,7 @@ fmt: check-go
 	goimports -w .
 
 docker:
-	docker build -t age-api:$(VERSION) .
+	KO_DOCKER_REPO=ko.local GOTOOLCHAIN=auto go run github.com/google/ko@v0.19.1 build --bare .
 
 clean:
 	rm -rf bin/
